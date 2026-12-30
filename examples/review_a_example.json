@@ -1,0 +1,15 @@
+{
+  "scope": "2d",
+  "seat": "A",
+  "receipt_code": "REPLACE_WITH_SEAT_A_RECEIPT_CODE_FROM_PACKET",
+  "packet_sha256": "REPLACE_WITH_SEAT_A_PACKET_SHA256",
+  "subject_rgba_sha256": "REPLACE_WITH_SUBJECT_RGBA_SHA256",
+  "verdict": "approve",
+  "evidence": [
+    "Top brass handle silhouette reads cleanly at 100% view size with crisp rim highlights.",
+    "Lampshade central diamond crest and bronze ribs are sharp without stray smearing."
+  ],
+  "summary": "Clean silhouette and focal markings with no visible artifacts.",
+  "issues": [],
+  "reviewer_label": "reviewer-a"
+}

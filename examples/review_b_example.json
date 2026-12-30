@@ -1,0 +1,15 @@
+{
+  "scope": "2d",
+  "seat": "B",
+  "receipt_code": "REPLACE_WITH_SEAT_B_RECEIPT_CODE_FROM_PACKET",
+  "packet_sha256": "REPLACE_WITH_SEAT_B_PACKET_SHA256",
+  "subject_rgba_sha256": "REPLACE_WITH_SUBJECT_RGBA_SHA256",
+  "verdict": "approve",
+  "evidence": [
+    "Compared with reference_01.png, the top handle is clearly widened and thicker as requested.",
+    "The lampshade crimson diamond emblem and lower tassel match reference_01.png without unintended changes."
+  ],
+  "summary": "Matches neutral requirements and preserves reference details outside the handle zone.",
+  "issues": [],
+  "reviewer_label": "reviewer-b"
+}

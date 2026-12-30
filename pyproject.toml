@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soloforge-art-automation"
+version = "0.1.0"
+description = "Offline CLI for 2D/3D solo-developer art review, pixel-exact protected-region recovery, dual blind review material separation, replayable generation handoff, and limited read-only GLB precheck."
+readme = "QUICKSTART.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "SoloForge Art Automation Contributors" },
+]
+keywords = ["art", "review", "cli", "pillow", "sqlite", "glb", "gltf"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics",
+]
+dependencies = [
+    "Pillow>=10.0.0",
+]
+
+[project.scripts]
+sfart = "sfart.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sfart*"]
